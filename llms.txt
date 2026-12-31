@@ -1,0 +1,8 @@
+# swosfkn
+
+> 免费 AI 额度清单与 AI 每日简报，每天更新。额度只收免绑卡、官方可查证的免费 API 与试用，过期下架。
+
+## 页面
+- [首页](https://whichengpen-bit.github.io/swosfkn/): 免费AI额度与AI每日简报入口
+- [免费AI额度清单](https://whichengpen-bit.github.io/swosfkn/quota.html): 免绑卡免费 API 额度、每日上限与截止日
+- [AI每日简报](https://whichengpen-bit.github.io/daily-radar/): 49 个来源每日筛选的免费工具、开源、AI 与科技热点
